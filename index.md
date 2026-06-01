@@ -17,7 +17,7 @@
 <!-- Usage block:  $$\int_0^\infty e^{-x} dx = 1$$ -->
 
 
-Something devastating about calling this --
+Something devastating about reading this as follows:
 
 `log(x) = β₀ + β₁·S + β₂·Vᵢ + β₃·Vₐs + β₄·Vₐf + Ω`
 
@@ -39,8 +39,8 @@ can be read as a layered security architecture:
 
 | Security Layer | Physiological Layer                   | Mathematical Term |
 | -------------- | ------------------------------------- | ----------------- |
-| Outside        | Environment / stimulus field          | $x$.              |
-| Gate           | Salience filtering                    | $S$.              |
+| Outside        | Environment / stimulus field          | $x$               |
+| Gate           | Salience filtering                    | $S$               |
 | Driveway       | Incoming sensory traffic              | $V_i$             |
 | House          | Internal vascular state               | $V_{as}, V_{af}$  |
 | Intercom       | Cognition, interpretation, prediction | $\Omega$          |
@@ -140,7 +140,7 @@ $$
 -\log(x)=\beta_0+\beta_1S+\beta_2V_i+\beta_3V_{as}+\beta_4V_{af}+\Omega
 $$
 
-where (\Omega) is a psychological residue, you have:
+where $\Omega$ is a psychological residue, you have:
 
 $$
 \Omega =
@@ -387,7 +387,7 @@ A first-year student can memorize:
 
 Those are objects.
 
-But (\Omega) is not an object.
+But $\Omega$ is not an object.
 
 It is a topology.
 
