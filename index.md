@@ -488,7 +488,7 @@ In the security metaphor we discussed earlier:
 * $V_{as}$ = building structure
 * $V_{af}$ = dynamic utilities and control systems
 
-But (\Omega) is the security operations center.
+But $\Omega$ is the security operations center.
 
 Not a room.
 
